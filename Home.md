@@ -17,7 +17,7 @@ These courses belong to two terms, Fall 2017 and Winter 2018. Fall 2017 is desig
 
 ### Plugin configuration
 
-We need to configure the plugin to recognize our term codes. This will be specific to your student information system and internal naming conventions. The plugin looks at the idnumbers of courses as they're created. Given the sample data above, the following regular expression describes the idnumber and returns the term code:
+We need to configure the plugin to recognize our term codes. This will be specific to your student information system and internal naming conventions. The plugin looks at the idnumbers of courses as they're created. Given the sample data above, the following [regular expression](https://www.digitalocean.com/community/tutorials/an-introduction-to-regular-expressions) describes the idnumber and returns the term code:
 
 ```
 /[0-9]+\.([0-9]{6})/
